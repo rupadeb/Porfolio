@@ -6,30 +6,117 @@ body {
 }
 
 header {
-    background-color: #333;
-    color: white;
-    padding: 1rem;
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    /* Distribute space between the name and navigation */
+    align-items: center;
+    /* Vertically align the items in the center */
+    padding: 10px 20px;
 }
 
 header nav ul {
     list-style: none;
     display: flex;
-    justify-content: space-around;
+
+    justify-content: right;
 }
 
 header nav ul li {
-    margin: 0 15px;
+    margin: 0 25px;
 }
 
 header nav ul li a {
-    color: white;
+    color: black;
     text-decoration: none;
 }
 
 section {
-    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    /* Distribute space between the name and navigation */
+    align-items: left;
+    /* Vertically align the items in the center */
+    padding: 10px 20px;
+
 }
 
-h1 {
-    color: #333;
+/* Style for the About section */
+#about {
+    padding: 10px;
+    background-color: #f4f4f4;
+    /* Light background color */
+    display: flex;
+    flex-direction: column;
+    /* Stack the title and content vertically */
+
+}
+
+#about h2 {
+    margin-bottom: 20px;
+    align-items: left;
+}
+
+.about-content {
+    display: flex;
+    /* Use flexbox to align image and paragraph side by side */
+    align-items: stretch;
+    /* Make sure the items take the full height */
+    justify-content: space-between;
+    /* Space out the image and paragraph */
+    width: 100%;
+    /* Take up the full width of the container */
+    max-width: 1300px;
+    /* Max width for large screens */
+    margin: 0 auto;
+    /* Center the content horizontally */
+}
+
+.about-content p {
+    flex: 1;
+    /* Allow the paragraph to take up remaining space */
+    margin-right: 20px;
+    /* Add space between text and image */
+    line-height: 1.6;
+    /* Make the text more readable */
+    font-size: 26px;
+}
+
+.about-content img {
+    width: 400px;
+    /* Adjust the image width */
+    height: auto;
+    /* Maintain the aspect ratio */
+    object-fit: cover;
+    /* Ensure the image covers the space */
+    border-radius: 8px;
+    /* Optional: add rounded corners */
+}
+
+/* Remove default styles for links inside project card */
+.project-card {
+    text-decoration: none; /* Remove the underline from the card link */
+    color: inherit; /* Make the text inside the link inherit the color of its parent (normal text color) */
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
 }
